@@ -9,7 +9,7 @@
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
+      <canvas id="unity-canvas" width=960 height=720 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
@@ -55,9 +55,9 @@
       var loaderUrl = buildUrl + "/book2web.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/book2web.data.br",
-        frameworkUrl: buildUrl + "/book2web.framework.js.br",
-        codeUrl: buildUrl + "/book2web.wasm.br",
+        dataUrl: buildUrl + "/book2web.data",
+        frameworkUrl: buildUrl + "/book2web.framework.js",
+        codeUrl: buildUrl + "/book2web.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "Book2",
@@ -99,7 +99,7 @@
       } else {
         // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
         canvas.style.width = "960px";
-        canvas.style.height = "600px";
+        canvas.style.height = "720px";
       }
 
       document.querySelector("#unity-loading-bar").style.display = "block";
